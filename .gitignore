@@ -1,0 +1,7 @@
+# Nunca versionar segredos
+.env
+*.env
+
+# Dados de aplicação ficam no servidor, não no repositório
+appdata/
+dados/
